@@ -10,3 +10,12 @@ tokio-rustls = "0.26.6"
 
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+
+futures = "0.3"
+bytes = "1"
+thiserror = "1"
+notify-rust = { version = "4", features = ["images"] }
+base64 = "0.22"
+image = "0.25"
+anyhow = "1.0.104"
+enigo = { version = "0.6.1", default-features = false, features = ["wayland"] }
