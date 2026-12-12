@@ -4,7 +4,9 @@ members = ["app", "libnet", "notification", "pair", "shared", "shell", "slider",
 
 [workspace.dependencies]
 gpui-kit = "0.13.0"
+qrcode = "0.15.0"
 
 # internal lib
-libnet = { path = "libnet"}
-storage = { path = "storage"}
+libnet = { path = "libnet" }
+shared = { path = "shared" }
+storage = { path = "storage" }
