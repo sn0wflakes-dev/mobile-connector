@@ -14,11 +14,11 @@
         vulkan-loader
         wayland
         libxkbcommon
-        xorg.libxcb
-        xorg.libX11
-        xorg.libXcursor
-        xorg.libXi
-        xorg.libXrandr
+        libxcb
+        libx11
+        libxcursor
+        libxi
+        libxrandr
         fontconfig
         freetype
         openssl
