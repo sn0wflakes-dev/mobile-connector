@@ -1,3 +1,10 @@
 [workspace]
 resolver = "3"
-members = ["app", "libnet", "notification", "pair", "slider"]
+members = ["app", "libnet", "notification", "pair", "shared", "shell", "slider", "storage"]
+
+[workspace.dependencies]
+gpui-kit = "0.13.0"
+
+# internal lib
+libnet = { path = "libnet"}
+storage = { path = "storage"}

@@ -6,6 +6,12 @@ mod service;
 mod transports;
 mod utils;
 
+pub use net::NetHandler;
+pub use transports::{
+    pair::PairingEvent, pair::PairingEvents, pair::PairingRequest, tls::identity::Fingerprint,
+    tls::identity::from_hex, tls::identity::to_hex,
+};
+
 #[cfg(test)]
 mod test {
     use std::{net::SocketAddr, path::PathBuf, time::Duration};
