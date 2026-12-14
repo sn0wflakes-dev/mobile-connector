@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["app", "clipboard", "libnet", "notification", "pair", "settings", "shared", "shell", "slider", "storage"]
+members = ["app", "clipboard", "libnet", "libui", "notification", "pair", "settings", "shared", "shell", "slider", "storage"]
 
 [workspace.dependencies]
 gpui-kit = "0.13.0"
