@@ -272,6 +272,18 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 [[package]]
 name = "app"
 version = "0.1.0"
+dependencies = [
+ "clipboard",
+ "gpui-kit",
+ "libnet",
+ "notification",
+ "pair",
+ "settings",
+ "shared",
+ "shell",
+ "slider",
+ "storage",
+]
 
 [[package]]
 name = "arbitrary"
@@ -967,6 +979,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "clipboard"
+version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
+]
+
+[[package]]
 name = "cmake"
 version = "0.1.58"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1437,7 +1457,7 @@ dependencies = [
  "libc",
  "option-ext",
  "redox_users 0.5.3",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
@@ -4455,6 +4475,10 @@ dependencies = [
 [[package]]
 name = "notification"
 version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
+]
 
 [[package]]
 name = "notify"
@@ -5090,6 +5114,12 @@ dependencies = [
 [[package]]
 name = "pair"
 version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "libnet",
+ "qrcode",
+ "shared",
+]
 
 [[package]]
 name = "parking"
@@ -5495,6 +5525,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7f6d64c71eb498fe9eae14ce4ec935c555749aef511cca85b5568910d6e48001"
 dependencies = [
  "bytemuck",
+]
+
+[[package]]
+name = "qrcode"
+version = "0.15.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ace1a365f55004297f2cf24acfd96d02966246ca423385273b58a7dc873ee14d"
+dependencies = [
+ "image",
 ]
 
 [[package]]
@@ -6405,6 +6444,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "settings"
+version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
+]
+
+[[package]]
 name = "sha1_smol"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6444,6 +6491,14 @@ dependencies = [
 [[package]]
 name = "shell"
 version = "0.1.0"
+dependencies = [
+ "clipboard",
+ "gpui-kit",
+ "notification",
+ "settings",
+ "shared",
+ "slider",
+]
 
 [[package]]
 name = "shellexpand"
@@ -6542,6 +6597,9 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 [[package]]
 name = "slider"
 version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+]
 
 [[package]]
 name = "slotmap"

@@ -6,10 +6,10 @@ mod service;
 mod transports;
 mod utils;
 
-pub use net::NetHandler;
+pub use net::{NetConfig, NetHandler, PAIRING_CODE_TTL, spawn};
 pub use transports::{
     pair::PairingEvent, pair::PairingEvents, pair::PairingRequest, tls::identity::Fingerprint,
-    tls::identity::from_hex, tls::identity::to_hex,
+    tls::identity::from_hex, tls::identity::short, tls::identity::to_hex,
 };
 
 #[cfg(test)]
