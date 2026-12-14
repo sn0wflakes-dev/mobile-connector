@@ -9,11 +9,3 @@ fi
 
 # rebuild the cache forcefully
 _nix_direnv_force_reload=1 direnv exec "/home/sn0wflakes/Development/projects/connectr/desktop" true
-
-# Update the mtime for .envrc.
-# This will cause direnv to reload again - but without re-building.
-touch "/home/sn0wflakes/Development/projects/connectr/desktop/.envrc"
-
-# Also update the timestamp of whatever profile_rc we have.
-# This makes sure that we know we are up to date.
-touch -r "/home/sn0wflakes/Development/projects/connectr/desktop/.envrc" "/home/sn0wflakes/Development/projects/connectr/desktop/.direnv"/*.rc

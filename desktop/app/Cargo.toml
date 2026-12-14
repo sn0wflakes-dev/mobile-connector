@@ -4,3 +4,13 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+gpui-kit = { workspace = true }
+shared = { workspace = true }
+notification = { workspace = true }
+slider = { workspace = true }
+clipboard = { workspace = true }
+settings = { workspace = true }
+pair = { workspace = true }
+shell = { workspace = true }
+storage = { workspace = true }
+libnet = { workspace = true }

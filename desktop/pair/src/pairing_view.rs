@@ -6,7 +6,7 @@ use gpui_kit::{
     component::{ActiveTheme, white},
     div,
     prelude::FluentBuilder,
-    px,
+    px, rgb,
 };
 use libnet::PAIRING_CODE_TTL;
 use shared::{Net, Session, SessionEvent};
@@ -16,7 +16,6 @@ use crate::{
     request_dialog,
 };
 
-#[derive(Debug)]
 pub struct PairingView {
     model: PairingModel,
     refresh: Option<Task<()>>,
@@ -90,7 +89,7 @@ impl Render for PairingView {
             .items_center()
             .justify_center()
             .gap_3()
-            .bg(cx.theme().background)
+            .bg(rgb(0x1e1e2e))
             .text_color(cx.theme().foreground)
             .child(div().text_2xl().child("Connect to Mobile Device"))
             .child(
@@ -105,8 +104,8 @@ impl Render for PairingView {
                 div()
                     .p_6()
                     .rounded_xl()
-                    .bg(white())
-                    .child(qr_img(qr, px(5.0))),
+                    .bg(rgb(0x1e1e2e))
+                    .child(qr_img(qr, px(4.0))),
             );
         }
 
@@ -116,11 +115,15 @@ impl Render for PairingView {
 
 fn qr_img(qr: &QrMatrix, module: Pixels) -> impl IntoElement {
     let size = qr.size();
+    let background = rgb(0x1e1e2e);
+
     div().flex().flex_col().children((0..size).map(|y| {
         div().flex().children((0..size).map(move |x| {
-            div()
-                .size(module)
-                .bg(if qr.is_dark(x, y) { black() } else { white() })
+            div().size(module).bg(if qr.is_dark(x, y) {
+                rgb(0x45475a)
+            } else {
+                background
+            })
         }))
     }))
 }

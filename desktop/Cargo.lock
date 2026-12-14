@@ -272,6 +272,18 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 [[package]]
 name = "app"
 version = "0.1.0"
+dependencies = [
+ "clipboard",
+ "gpui-kit",
+ "libnet",
+ "notification",
+ "pair",
+ "settings",
+ "shared",
+ "shell",
+ "slider",
+ "storage",
+]
 
 [[package]]
 name = "arbitrary"
@@ -964,6 +976,14 @@ dependencies = [
  "crypto-common 0.1.7",
  "inout",
  "zeroize",
+]
+
+[[package]]
+name = "clipboard"
+version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
 ]
 
 [[package]]
@@ -4455,6 +4475,10 @@ dependencies = [
 [[package]]
 name = "notification"
 version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
+]
 
 [[package]]
 name = "notify"
@@ -6420,6 +6444,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "settings"
+version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+ "shared",
+]
+
+[[package]]
 name = "sha1_smol"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6459,6 +6491,14 @@ dependencies = [
 [[package]]
 name = "shell"
 version = "0.1.0"
+dependencies = [
+ "clipboard",
+ "gpui-kit",
+ "notification",
+ "settings",
+ "shared",
+ "slider",
+]
 
 [[package]]
 name = "shellexpand"
@@ -6557,6 +6597,9 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 [[package]]
 name = "slider"
 version = "0.1.0"
+dependencies = [
+ "gpui-kit",
+]
 
 [[package]]
 name = "slotmap"

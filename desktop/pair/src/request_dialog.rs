@@ -21,33 +21,48 @@ pub(crate) fn open(session: Entity<Session>, window: &mut Window, cx: &mut App) 
     };
 
     window.open_dialog(cx, move |dialog, _, _| {
-        let accept = session.clone();
-        let close = session.clone();
-
         dialog
             .centered()
             .overlay(true)
             .overlay_closable(false)
             .keyboard(false)
             .close_button(false)
-            .content(|content, _, _| {
-                content
-                    .child(DialogHeader::new()
-                            .child(DialogTitle::new().child("Pairing Request"))
-                            .child(DialogDescription::new().child(
-                                "Another device want to content. \
-                                Accept the request to pair",
-                            )),
-                    )
-                    .child(DialogFooter::new()
-                            .justify_end()
-                            .child(Button::new("decline").label("Decline").on_click(|_, _, cx| {
-                                accept.update(cx, |session, cx| session.reject(cx));
-                            }))
-                            .child(Button::new("accept").label("Accept").on_click(|_, _, cx| {
-                                accept.update(cx, |session, cx| session.accept(cx));
-                            })),
-                    )
+            .content({
+                let session = session.clone();
+
+                move |content, _, _| {
+                    content
+                        .child(
+                            DialogHeader::new()
+                                .child(DialogTitle::new().child("Pairing Request"))
+                                .child(DialogDescription::new().child(
+                                    "Another device wants to connect. \
+                                     Accept the request to pair.",
+                                )),
+                        )
+                        .child(
+                            DialogFooter::new()
+                                .justify_end()
+                                .child(Button::new("decline").label("Decline").on_click({
+                                    let session = session.clone();
+
+                                    move |_, _, cx| {
+                                        session.update(cx, |session, cx| {
+                                            session.reject(cx);
+                                        });
+                                    }
+                                }))
+                                .child(Button::new("accept").label("Accept").on_click({
+                                    let session = session.clone();
+
+                                    move |_, _, cx| {
+                                        session.update(cx, |session, cx| {
+                                            session.accept(cx);
+                                        });
+                                    }
+                                })),
+                        )
+                }
             })
     });
 }
