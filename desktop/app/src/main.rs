@@ -29,6 +29,8 @@ fn main() -> anyhow::Result<()> {
     application().with_assets(assets::Assets).run(move |cx| {
         gpui_kit::init(cx);
 
+        libui::init(cx);
+
         cx.set_global(Net::new(net));
         let session = cx.new(|cx| Session::new(paired_file, events, cx));
 

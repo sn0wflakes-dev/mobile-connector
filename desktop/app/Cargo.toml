@@ -14,3 +14,4 @@ pair = { workspace = true }
 shell = { workspace = true }
 storage = { workspace = true }
 libnet = { workspace = true }
+libui = { workspace = true }
