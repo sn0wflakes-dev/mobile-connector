@@ -36,3 +36,4 @@ pair = { path = "pair" }
 settings = { path = "settings" }
 slider = { path = "slider" }
 shell = { path = "shell" }
+libui = { path = "libui" }

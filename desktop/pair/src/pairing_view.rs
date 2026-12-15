@@ -89,13 +89,13 @@ impl Render for PairingView {
             .items_center()
             .justify_center()
             .gap_3()
-            .bg(rgb(0x1e1e2e))
-            .text_color(cx.theme().foreground)
-            .child(div().text_2xl().child("Connect to Mobile Device"))
+            .bg(cx.theme().background)
+            .text_color(rgb(0xcdd6f4))
+            .child(div().text_3xl().child("Connect to Mobile Device"))
             .child(
                 div()
-                    .text_sm()
-                    .text_color(cx.theme().muted_foreground)
+                    .text_lg()
+                    .text_color(rgb(0xc6d0f5))
                     .child("Scan the QR code with the Connectr app to connect"),
             );
 
@@ -104,7 +104,7 @@ impl Render for PairingView {
                 div()
                     .p_6()
                     .rounded_xl()
-                    .bg(rgb(0x1e1e2e))
+                    .bg(rgb(0xcdd6f4))
                     .child(qr_img(qr, px(4.0))),
             );
         }

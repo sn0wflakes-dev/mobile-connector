@@ -276,6 +276,7 @@ dependencies = [
  "clipboard",
  "gpui-kit",
  "libnet",
+ "libui",
  "notification",
  "pair",
  "settings",
